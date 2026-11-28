@@ -2,7 +2,7 @@
 
 A real-time messaging application built with Next.js and TypeScript, featuring live message updates powered by Upstash Realtime and a type-safe API layer.
 
-[![Live Demo]([https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://realtime-chat-zeta-one.vercel.app/](https://realtime-chat-zeta-plum.vercel.app/))
+[![Live Demo](https://realtime-chat-zeta-plum.vercel.app/)
 
 ![Next.js](https://img.shields.io/badge/Next.js-black?logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -89,7 +89,7 @@ npm run start
 
 ## ☁️ Deployment
 
-Deployed on Vercel: [realtime-chat-zeta-one.vercel.app]([https://realtime-chat-zeta-one.vercel.app/](https://realtime-chat-zeta-plum.vercel.app/))
+Deployed on Vercel: [Live Demo](https://realtime-chat-zeta-plum.vercel.app/)
 
 Add the required Upstash environment variables to the Vercel project settings.
 
