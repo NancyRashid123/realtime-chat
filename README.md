@@ -2,7 +2,7 @@
 
 A real-time messaging application built with Next.js and TypeScript, featuring live message updates powered by Upstash Realtime and a type-safe API layer.
 
-
+[Live Demo](https://realtime-chat-zeta-plum.vercel.app/)
 
 ![Next.js](https://img.shields.io/badge/Next.js-black?logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
